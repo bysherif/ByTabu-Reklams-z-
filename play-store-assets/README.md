@@ -12,3 +12,8 @@ Aşağıdaki dosyaların üzerine tıklayıp sağ üstteki **Download raw file**
 - **2. Canlı Oyun Kartı:** [ekran_2_oyun_karti_1080x1920.png](./ekran_2_oyun_karti_1080x1920.png)
 - **3. Kategori Seçimi (18 Kategori):** [ekran_3_kategoriler_1080x1920.png](./ekran_3_kategoriler_1080x1920.png)
 - **4. Oyun Sonu & Sürpriz Ödül:** [ekran_4_oyun_sonu_1080x1920.png](./ekran_4_oyun_sonu_1080x1920.png)
+
+## Katlanabilir Cihaz Ekran Görüntüleri (3 Adet • 1:1, 4:3, 10:16 PNG)
+- **1. Açık Ekran (1:1 • 1600 × 1600 px):** [katlanabilir_1_acik_1x1_1600x1600.png](./katlanabilir_1_acik_1x1_1600x1600.png)
+- **2. Açık Ekran (4:3 • 1600 × 1200 px):** [katlanabilir_2_acik_4x3_1600x1200.png](./katlanabilir_2_acik_4x3_1600x1200.png)
+- **3. Dış Kapalı Ekran Dikey (10:16 • 1000 × 1600 px):** [katlanabilir_3_kapali_10x16_1000x1600.png](./katlanabilir_3_kapali_10x16_1000x1600.png)
