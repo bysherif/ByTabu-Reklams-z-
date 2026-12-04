@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">ByTabu</string>
+    <string name="splash_creator_name">MUHAMMED ŞERİF ÖZBAYSAR</string>
+
+    <!-- Main Menu -->
+    <string name="menu_subtitle">TÜRKÇE KELİME VE ANLATIM OYUNU</string>
+    <string name="menu_start_game">Oyuna Başla</string>
+    <string name="menu_create_teams">Takım Oluştur</string>
+    <string name="menu_select_categories">Kategori Seçimi</string>
+    <string name="menu_settings">Oyun Ayarları</string>
+    <string name="menu_how_to_play">Nasıl Oynanır?</string>
+    <string name="menu_share_web">Web\'de Paylaş</string>
+    <string name="menu_about">Oyun Hakkında</string>
+    <string name="menu_offline_badge">Çevrimdışı Hazır</string>
+
+    <!-- Navigation & Common -->
+    <string name="action_back">Geri</string>
+    <string name="action_save_and_return">Kaydet ve Dön</string>
+    <string name="action_select_all">Tümünü Seç</string>
+    <string name="action_clear_all">Temizle</string>
+    <string name="action_continue">Devam Et</string>
+    <string name="action_cancel">Vazgeç</string>
+
+    <!-- Team Setup -->
+    <string name="teams_title">Takım Oluştur</string>
+    <string name="teams_subtitle">En az 2, en fazla 6 takım oluşturabilirsiniz.</string>
+    <string name="teams_add">Takım Ekle</string>
+    <string name="teams_remove">Takımı Sil</string>
+    <string name="teams_name_label">Takım Adı</string>
+    <string name="teams_start_match">Bu Takımlarla Başla</string>
+
+    <!-- Categories -->
+    <string name="categories_title">Kategori Seçimi</string>
+    <string name="categories_subtitle">Oynamak istediğiniz kelime havuzlarını seçin.</string>
+    <string name="categories_min_warning">En az 1 kategori seçili olmalıdır.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Oyun Ayarları</string>
+    <string name="settings_round_duration">Tur Süresi</string>
+    <string name="settings_pass_penalty">Pas Cezası</string>
+    <string name="settings_taboo_penalty">Tabu Cezası</string>
+    <string name="settings_pass_limit">Tur Başına Pas Hakkı</string>
+    <string name="settings_end_condition">Oyun Bitiş Koşulu</string>
+    <string name="settings_rounds_count">Her Takım İçin Tur Sayısı</string>
+    <string name="settings_target_score">Hedef Puan</string>
+    <string name="settings_sound_effects">Ses Efektleri</string>
+    <string name="settings_vibration">Dokunsal Geri Bildirim</string>
+    <string name="settings_reset_defaults">Varsayılana Sıfırla</string>
+
+    <!-- Gameplay -->
+    <string name="game_describe_word">ANLATILACAK KELİME</string>
+    <string name="game_forbidden_words">YASAKLI KELİMELER</string>
+    <string name="game_btn_correct">DOĞRU</string>
+    <string name="game_btn_pass">PAS</string>
+    <string name="game_btn_taboo">TABU</string>
+    <string name="game_btn_next">Sonraki Kelime</string>
+    <string name="game_btn_pause">Duraklat</string>
+    <string name="game_btn_resume">Devam Et</string>
+    <string name="game_paused_title">OYUN DURAKLATILDI</string>
+    <string name="game_paused_subtitle">Kart güvenlik amacıyla gizlendi.</string>
+    <string name="game_end_turn">Turu Bitir</string>
+    <string name="game_finish_match">Oyunu Bitir</string>
+    <string name="game_return_menu">Ana Menü</string>
+    <string name="game_ready_title">SIRA SİZDE!</string>
+    <string name="game_start_turn">Turu Başlat</string>
+    <string name="game_turn_over">SÜRE DOLDU!</string>
+    <string name="game_next_team">Sıradaki Takıma Geç</string>
+    <string name="game_see_results">Sonuçları Gör</string>
+    <string name="game_pass_exhausted">Pas hakkı doldu</string>
+
+    <!-- Game Over -->
+    <string name="gameover_winner_badge">ŞAMPİYON TAKIM</string>
+    <string name="gameover_tie_title">BERABERLİK!</string>
+    <string name="gameover_tie_subtitle">Zirvede eşitlik var, harika bir mücadeleydi!</string>
+    <string name="gameover_play_again">Yeniden Oyna</string>
+    <string name="gameover_tiebreaker">Uzatma Turu Oyna</string>
+    <string name="gameover_main_menu">Ana Menüye Dön</string>
+    <string name="gameover_scoreboard">Final Puan Tablosu</string>
+    <string name="gameover_share_score">Skoru Paylaş</string>
+    <string name="gameover_surprise_title">Sürpriz Zafer Ödülü!</string>
+
+    <!-- Share Web -->
+    <string name="share_web_title">Web\'de Paylaş</string>
+
+    <!-- How To Play -->
+    <string name="howto_title">Nasıl Oynanır?</string>
+    <string name="howto_example_title">Örnek Tabu Kartı</string>
+</resources>

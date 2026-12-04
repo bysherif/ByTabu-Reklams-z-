@@ -1,0 +1,6 @@
+{
+  "name": "ByTabu",
+  "description": "Tamamen Türkçe, çevrimdışı oynanabilen 500+ kartlık modern neon tasarımlı Tabu Kelime Oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
